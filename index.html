@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GREEN API TEST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <div class="left">
+
+        <input type="text" id="idInstance" placeholder="idInstance">
+
+        <input type="text" id="apiToken" placeholder="ApiTokenInstance">
+
+        <button onclick="getSettings()">getSettings</button>
+
+        <button onclick="getStateInstance()">getStateInstance</button>
+
+        <input type="text" id="phone" placeholder="79999999999">
+
+        <textarea id="message" placeholder="Hello world!"></textarea>
+
+        <button onclick="sendMessage()">sendMessage</button>
+
+        <input type="text" id="phoneFile" placeholder="79999999999">
+
+        <input type="text" id="fileUrl" placeholder="https://site.com/file.jpg">
+
+        <button onclick="sendFile()">sendFileByUrl</button>
+
+    </div>
+
+    <div class="right">
+        <textarea id="result" readonly></textarea>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
